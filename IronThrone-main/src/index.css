@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #D4AF37; /* Gold */
+  --color-dark: #1a1a1a;
+}
+
+body {
+  @apply bg-gray-900 text-white;
+}
